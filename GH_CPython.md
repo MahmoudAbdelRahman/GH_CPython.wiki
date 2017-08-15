@@ -3,9 +3,18 @@
 
 `C:\Users\[YourComputerName]\AppData\Roaming\Grasshopper\Libraries\`
 
-2. Open Rhino **as administrator**
+2. Open Rhino **as administrator**.
 3. Once you run grasshopper, you will notice a new dialogue box 'locatePython' asking you to specify your preferred Python interpreter as follows: 
 
 ![image](https://user-images.githubusercontent.com/6969514/29321178-df6db55e-81d9-11e7-917b-f6cb8ef00c41.png)
 
 In my case, it has a default value of `C:\Python27\Python.exe` and I'm OK with that. 
+
+4. Congratulations! , now you have successfully installed GH_CPython. Now, where can you find this component? 
+
+* You will find this component at **Maths**>**Scripts**>**GH_CPython**
+
+![image](https://user-images.githubusercontent.com/6969514/29321407-a0728fb8-81da-11e7-9735-e328b689cbac.png)
+
+***
+# Create your first GH_CPython plugin
