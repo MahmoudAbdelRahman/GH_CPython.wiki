@@ -13,8 +13,16 @@ In my case, it has a default value of `C:\Python27\Python.exe` and I'm OK with t
 4. Congratulations! , now you have successfully installed GH_CPython. Now, where can you find this component? 
 
 * You will find this component at **Maths**>**Scripts**>**GH_CPython**
+* Or, you can double click on the Grasshopper canvas, and type `gh_cp..` it will appear.
 
 ![image](https://user-images.githubusercontent.com/6969514/29321407-a0728fb8-81da-11e7-9735-e328b689cbac.png)
 
 ***
 # Create your first GH_CPython plugin
+Now you are ready to create your first plugin. 
+
+1. create a new GH_CPython component by dragging and dropping it into the canvas, then right click and change its name to `FirstPlugin` 
+![changename](https://user-images.githubusercontent.com/6969514/29321927-3c678e04-81dc-11e7-9d7c-993406203a53.png)
+2. To start coding, double click on the component name or icon a new python editor widow will appear, this window has already some text, don't worry about the text, you can remove it if you wish, however, this text includes the description of the component as well as the description of inputs and outputs, we will clarify it in the following section.
+
+![image](https://user-images.githubusercontent.com/6969514/29322249-2d4245c6-81dd-11e7-96c0-45a94f45e786.png)
