@@ -43,3 +43,15 @@ output_ += "I'm " + str(x) + " years old"
 ```
 
 ![image](https://user-images.githubusercontent.com/6969514/29322953-c8d6dfea-81df-11e7-9290-787d08d78b0f.png)
+
+6. Now, lets change the icon of this component, for example, I'll use the following icon, notice that it should be a 24x24 pixel image. 
+![firstplugin](https://user-images.githubusercontent.com/6969514/29323675-e78eea16-81e1-11e7-9b0c-8d3d3203cc93.png)
+. Simply, drag and drop it into the center of your plugin. If it is 24x24 pixel image, it will change as follows:
+
+![image](https://user-images.githubusercontent.com/6969514/29323827-4fabd3de-81e2-11e7-828a-6e676b3ba9f4.png)
+
+7. Everything is almost done, however, you can add some extra features such as the description of the plugin, and the description of the inputs and outputs, this is very important to make your plugin readable and easily used. But first, What is the description of the component ? 
+    * if you hovered your mouse over the component, a yellow panel will appear that indicate the name of the plugin and its function... 
+    * Also, if you hover your mouse cursor over any of the inputs or outputs, a similar window will appear indicating the description of the input or output. 
+
+![image](https://user-images.githubusercontent.com/6969514/29324132-62de8b3a-81e3-11e7-989b-7d3ae9f6103e.png)
