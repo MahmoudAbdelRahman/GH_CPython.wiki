@@ -102,7 +102,7 @@ and age in two senteses.
 
 ![image](https://user-images.githubusercontent.com/6969514/29325197-30661944-81e7-11e7-9de7-ee8cd4a4e800.png)
 
-10. Finally, to save your Firstplugin, click on the component, then go to `File > Create user object` a new window will appear as shown change the `Category` name to `Fb` and the `Sub-Category` to `pluginNo01` or any other names then click on `Ok`
+10. Finally, to save your Firstplugin, click on the component, then go to `File > Create user object` a new window will appear as shown change the `Category` name to `FP` and the `Sub-Category` to `pluginNo01` or any other names then click on `Ok`
 
 ![image](https://user-images.githubusercontent.com/6969514/29325321-7e32a3b8-81e7-11e7-8a27-4952319281dc.png)
 
