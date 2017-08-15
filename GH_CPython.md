@@ -51,7 +51,20 @@ output_ += "I'm " + str(x) + " years old"
 ![image](https://user-images.githubusercontent.com/6969514/29323827-4fabd3de-81e2-11e7-828a-6e676b3ba9f4.png)
 
 7. Everything is almost done, however, you can add some extra features such as the description of the plugin, and the description of the inputs and outputs, this is very important to make your plugin readable and easily used. But first, What is the description of the component ? 
-    * if you hovered your mouse over the component, a yellow panel will appear that indicate the name of the plugin and its function... 
+    * if you hovered your mouse over the component, a yellow panel will appear that indicate the name of the plugin and its function... the default text is  ` Description of the plugin Here \n Write here any thing... `
+
     * Also, if you hover your mouse cursor over any of the inputs or outputs, a similar window will appear indicating the description of the input or output. 
 
 ![image](https://user-images.githubusercontent.com/6969514/29324132-62de8b3a-81e3-11e7-989b-7d3ae9f6103e.png)
+
+8. To change the default description of the component, we will add these lines of code at the beginning of the python editor ** Then click on test or close button so that changes take effect**: 
+```Python
+# First Plugin
+"""
+[desc]
+First Plugin:
+This is my first GH_CPython plugin 
+[/desc]
+"""
+```
+![image](https://user-images.githubusercontent.com/6969514/29324723-6f84e45e-81e5-11e7-801f-bc14248513ee.png)
