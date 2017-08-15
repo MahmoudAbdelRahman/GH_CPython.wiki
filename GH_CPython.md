@@ -68,3 +68,45 @@ This is my first GH_CPython plugin
 """
 ```
 ![image](https://user-images.githubusercontent.com/6969514/29324723-6f84e45e-81e5-11e7-801f-bc14248513ee.png)
+
+9. To add description to the inputs or outputs, we will put each input description inside the following tag:
+    * for inputs,  `<inp>` inputname : description `</inp>`
+    * For outputs, `<out>` outputName: description `</out>`
+
+So, the above code will be updated to the following:
+
+```python
+# First Plugin
+"""
+[desc]
+First Plugin:
+This is my first GH_CPython plugin 
+[/desc]
+
+<inp>
+_input: This is the input descripton 
+    It is a string that contain the userName
+</inp>
+
+<inp>
+x: This is an integer indicating the age of the
+user default value is 30.
+</inp>
+
+<out>
+output_ : This is a string showing username
+and age in two senteses.
+</out>
+"""
+```
+
+![image](https://user-images.githubusercontent.com/6969514/29325197-30661944-81e7-11e7-9de7-ee8cd4a4e800.png)
+
+10. Finally, to save your Firstplugin, click on the component, then go to `File > Create user object` a new window will appear as shown change the `Category` name to `Fb` and the `Sub-Category` to `pluginNo01` or any other names then click on `Ok`
+
+![image](https://user-images.githubusercontent.com/6969514/29325321-7e32a3b8-81e7-11e7-8a27-4952319281dc.png)
+
+Congratulations!!!, you will notice a new tab called `FP` has appeared on the `Component Tabs`: 
+![image](https://user-images.githubusercontent.com/6969514/29325593-973f3ff0-81e8-11e7-80ee-e0e0e8a9c7dc.png)
+
+ 
