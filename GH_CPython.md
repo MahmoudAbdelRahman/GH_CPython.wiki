@@ -26,3 +26,20 @@ Now you are ready to create your first plugin.
 2. To start coding, double click on the component name or icon a new python editor widow will appear, this window has already some text, don't worry about the text, you can remove it if you wish, however, this text includes the description of the component as well as the description of inputs and outputs, we will clarify it in the following section.
 
 ![image](https://user-images.githubusercontent.com/6969514/29322249-2d4245c6-81dd-11e7-96c0-45a94f45e786.png)
+
+3. Now, lets add new input before we write our code. To do this, continue zooming in until this marks appear `(+)`,`(-)`, to add new input, click on the addition cross mark. a new input will be added and automatically named `x`, you can change its name by right clicking on it and changing its name from the text box that appears on the top of the menu, but, I'll keep it as is.
+
+![image](https://user-images.githubusercontent.com/6969514/29322450-ccbe41b8-81dd-11e7-827c-5aefcd15f933.png)
+
+4. Now, lets add some variables to the component, for example, I'll add a panel to the `_input` input, a numerical slider to the `x` input, and a panel to the `output_` output , change the values as you like. 
+
+![image](https://user-images.githubusercontent.com/6969514/29322701-acc869d2-81de-11e7-86c6-81ffc9afe806.png)
+
+5. This is great!, now, lets start coding, I'll write these three lines of code: 
+```Python
+output_ = "My name is " + _input
+output_ += "\n"
+output_ += "I'm " + str(x) + " years old"
+```
+
+![image](https://user-images.githubusercontent.com/6969514/29322953-c8d6dfea-81df-11e7-9290-787d08d78b0f.png)
