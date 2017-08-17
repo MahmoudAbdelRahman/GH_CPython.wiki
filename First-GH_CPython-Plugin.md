@@ -46,7 +46,7 @@ output_ += "I'm " + str(x) + " years old"
 
 6. Now, lets change the icon of this component, for example, I'll use the following icon, notice that it should be a 24x24 pixel image. 
 ![firstplugin](https://user-images.githubusercontent.com/6969514/29323675-e78eea16-81e1-11e7-9b0c-8d3d3203cc93.png)
-. Simply, drag and drop it into the center of your plugin. If it is 24x24 pixel image, it will change as follows:
+. Simply, drag and drop it into the center of your plugin. If it is 24x24 pixel image, it will be changed as follows:
 
 ![image](https://user-images.githubusercontent.com/6969514/29323827-4fabd3de-81e2-11e7-828a-6e676b3ba9f4.png)
 
