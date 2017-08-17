@@ -1,2 +1,3 @@
 Welcome to the GH_CPython wiki!
-* [Installing and creating first GH_CPython plugin](https://github.com/MahmoudAbdelRahman/GH_CPython/wiki/First-GH_CPython-Plugin)
+1. [Installation](https://github.com/MahmoudAbdelRahman/GH_CPython/wiki/01-Download-and-install-GH_CPython)
+2. [First plugin (tutorial)](https://github.com/MahmoudAbdelRahman/GH_CPython/wiki/02--First-GH_CPython-plugin)
